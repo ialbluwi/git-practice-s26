@@ -1,3 +1,3 @@
-grades = [80, 90, 85]
+grades = [80, 90, 85]# list
 
-print(sum(grades) / len(grades))
+print(sum(grades) / len(grades))#------>avg 
