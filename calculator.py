@@ -1,3 +1,4 @@
+# added comment bu dania alomari
 def add(a, b):
     return a + b
 
